@@ -99,7 +99,7 @@ const Navbar = () => {
                   {link.name}
                 </a>
               ))}
-              <a href="https://wa.me/971505161988" target="_blank" rel="noopener noreferrer" onClick={() => {
+              <a href="https://wa.me/971505388927" target="_blank" rel="noopener noreferrer" onClick={() => {
                 setIsOpen(false);
                 if (typeof window.gtag === 'function') {
                   window.gtag('event', 'conversion', { 'send_to': 'AW-18190526699/LvobCJSairUcEOvR9eFD' });
