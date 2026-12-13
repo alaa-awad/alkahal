@@ -34,7 +34,7 @@ const Navbar = () => {
     <nav className={`fixed w-full z-50 transition-all duration-300 ${scrolled ? 'bg-dark/90 backdrop-blur-lg shadow-lg py-3' : 'bg-transparent py-5'}`}>
       <div className="container mx-auto px-4 md:px-8">
         <div className="flex justify-between items-center">
-          
+
           {/* Logo */}
           <a href="#" className="text-2xl md:text-3xl font-bold text-gold flex items-center gap-2">
             الخال <span className="text-white text-sm bg-gold/20 px-2 py-1 rounded-md ml-2">VIP</span>
@@ -51,15 +51,15 @@ const Navbar = () => {
                 </li>
               ))}
             </ul>
-            
+
             <div className="flex items-center gap-4">
               <button onClick={toggleLanguage} className="flex items-center gap-2 text-gray-300 hover:text-gold transition-colors">
                 <Globe size={18} />
                 <span className="text-sm font-bold uppercase">{i18n.language === 'ar' ? 'EN' : 'AR'}</span>
               </button>
-              <a href="https://wa.me/971505161988" target="_blank" rel="noopener noreferrer" onClick={() => {
+              <a href="https://wa.me/971505388927" target="_blank" rel="noopener noreferrer" onClick={() => {
                 if (typeof window.gtag === 'function') {
-                  window.gtag('event', 'conversion', {'send_to': 'AW-18190526699/LvobCJSairUcEOvR9eFD'});
+                  window.gtag('event', 'conversion', { 'send_to': 'AW-18190526699/LvobCJSairUcEOvR9eFD' });
                 }
               }} className="bg-gold hover:bg-gold-hover text-dark font-bold px-5 py-2 rounded-full transition-all transform hover:scale-105 shadow-lg shadow-gold/20">
                 {t('contact')}
@@ -82,7 +82,7 @@ const Navbar = () => {
       {/* Mobile Menu */}
       <AnimatePresence>
         {isOpen && (
-          <motion.div 
+          <motion.div
             initial={{ opacity: 0, height: 0 }}
             animate={{ opacity: 1, height: 'auto' }}
             exit={{ opacity: 0, height: 0 }}
@@ -90,9 +90,9 @@ const Navbar = () => {
           >
             <div className="px-4 py-6 flex flex-col gap-4">
               {navLinks.map((link, index) => (
-                <a 
-                  key={index} 
-                  href={link.href} 
+                <a
+                  key={index}
+                  href={link.href}
                   onClick={() => setIsOpen(false)}
                   className="text-gray-300 hover:text-gold text-lg font-medium border-b border-white/5 pb-2"
                 >
@@ -102,7 +102,7 @@ const Navbar = () => {
               <a href="https://wa.me/971505161988" target="_blank" rel="noopener noreferrer" onClick={() => {
                 setIsOpen(false);
                 if (typeof window.gtag === 'function') {
-                  window.gtag('event', 'conversion', {'send_to': 'AW-18190526699/LvobCJSairUcEOvR9eFD'});
+                  window.gtag('event', 'conversion', { 'send_to': 'AW-18190526699/LvobCJSairUcEOvR9eFD' });
                 }
               }} className="bg-gold text-center text-dark font-bold px-5 py-3 rounded-xl mt-4">
                 {t('contact')}
