@@ -37,7 +37,7 @@ const Services = () => {
     <section id="services" className="py-24 bg-dark relative">
       <div className="container mx-auto px-4">
         <div className="text-center mb-16">
-          <motion.h2 
+          <motion.h2
             initial={{ opacity: 0, y: 20 }}
             whileInView={{ opacity: 1, y: 0 }}
             viewport={{ once: true }}
@@ -45,7 +45,7 @@ const Services = () => {
           >
             {t('our_services')}
           </motion.h2>
-          <motion.div 
+          <motion.div
             initial={{ opacity: 0, width: 0 }}
             whileInView={{ opacity: 1, width: "100px" }}
             viewport={{ once: true }}
@@ -65,9 +65,9 @@ const Services = () => {
             >
               <div className="relative h-64 overflow-hidden">
                 <div className="absolute inset-0 bg-dark/20 group-hover:bg-transparent transition-all z-10"></div>
-                <img 
-                  src={service.img} 
-                  alt={service.title} 
+                <img
+                  src={service.img}
+                  alt={service.title}
                   className="w-full h-full object-cover transform group-hover:scale-110 transition-transform duration-700"
                 />
               </div>
@@ -75,9 +75,9 @@ const Services = () => {
                 <h3 className="text-xl font-bold text-white mb-3 group-hover:text-gold transition-colors">{service.title}</h3>
                 <p className="text-gray-400 text-sm leading-relaxed">{service.desc}</p>
                 <div className="mt-6 flex justify-end">
-                  <a href="https://wa.me/971505161988" target="_blank" rel="noopener noreferrer" onClick={() => {
+                  <a href="https://wa.me/971505388927" target="_blank" rel="noopener noreferrer" onClick={() => {
                     if (typeof window.gtag === 'function') {
-                      window.gtag('event', 'conversion', {'send_to': 'AW-18190526699/LvobCJSairUcEOvR9eFD'});
+                      window.gtag('event', 'conversion', { 'send_to': 'AW-18190526699/LvobCJSairUcEOvR9eFD' });
                     }
                   }} className="text-gold hover:text-white font-medium text-sm transition-colors flex items-center gap-1">
                     {t('book_now')} &rarr;

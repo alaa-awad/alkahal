@@ -36,7 +36,7 @@ const Footer = () => {
             <h4 className="text-xl font-bold text-white mb-6">{t('services')}</h4>
             <ul className="space-y-4">
               <li><a href="#" className="text-gray-400 hover:text-gold transition-colors">{t('vip_delivery')}</a></li>
-               {            /* <li><a href="#" className="text-gray-400 hover:text-gold transition-colors">{t('workers_delivery')}</a></li>*/}
+              {            /* <li><a href="#" className="text-gray-400 hover:text-gold transition-colors">{t('workers_delivery')}</a></li>*/}
               <li><a href="#" className="text-gray-400 hover:text-gold transition-colors">{t('food_delivery')}</a></li>
               <li><a href="#" className="text-gray-400 hover:text-gold transition-colors">{t('animal_transport')}</a></li>
               <li><a href="#" className="text-gray-400 hover:text-gold transition-colors">{t('furniture_transport')}</a></li>
@@ -53,7 +53,7 @@ const Footer = () => {
               </li>
               <li className="flex items-center gap-3 text-gray-400">
                 <Phone className="text-gold shrink-0" size={20} />
-                <span dir="ltr">+971 50 516 1988</span>
+                <span dir="ltr">+971 50 538 8927</span>
               </li>
               <li className="flex items-center gap-3 text-gray-400">
                 <Mail className="text-gold shrink-0" size={20} />
